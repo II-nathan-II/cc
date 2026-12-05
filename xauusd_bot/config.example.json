@@ -1,0 +1,31 @@
+{
+  "symbol": "XAUUSD",
+  "data_instrument": "XAUUSD-PERP",
+  "timeframe": "1h",
+  "initial_equity": 10000,
+  "strategy": {
+    "ema_fast": 50,
+    "ema_slow": 200,
+    "rsi_long_trigger": 40,
+    "rsi_short_trigger": 60,
+    "adx_min": 20,
+    "sl_atr_mult": 1.5,
+    "tp_atr_mult": 3.0,
+    "breakeven_at_r": 1.0,
+    "session_start_utc": 7,
+    "session_end_utc": 20,
+    "allow_short": true
+  },
+  "risk": {
+    "risk_per_trade": 0.01,
+    "max_daily_loss": 0.03,
+    "max_drawdown": 0.15,
+    "max_open_positions": 1,
+    "contract_size": 100
+  },
+  "costs": {
+    "spread": 0.30,
+    "commission_per_lot": 7.0,
+    "slippage": 0.10
+  }
+}
