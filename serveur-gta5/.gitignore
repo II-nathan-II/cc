@@ -1,0 +1,9 @@
+# Binaires du serveur (téléchargés par installer.sh / installer.ps1)
+artifacts/
+# Ressources officielles (téléchargées par le script)
+server-data/resources/[cfx-default]/
+# Cache et données générées
+server-data/cache/
+txData/
+# NE JAMAIS publier la clé de licence
+server-data/licence.cfg

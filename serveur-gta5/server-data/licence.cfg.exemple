@@ -1,0 +1,3 @@
+# Copie ce fichier en "licence.cfg" et colle ta clé dedans.
+# Clé gratuite à générer sur https://portal.cfx.re (Server Registration Keys).
+sv_licenseKey "COLLE_TA_CLE_ICI"
